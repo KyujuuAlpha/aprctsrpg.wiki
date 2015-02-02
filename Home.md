@@ -1,2 +1,2 @@
 Welcome to the aprctsrpg wiki!
-[hi](index.html)
+[hi](http://htmlpreview.github.io/?https://github.com/wiki/Enthri/aprctsrpg/index.html)
